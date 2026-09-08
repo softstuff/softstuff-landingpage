@@ -1,6 +1,6 @@
 # SoftStuff AB — Landningssida (softstuff.se)
 
-Modern, blixtsnabb och underhållsfri landningssida för **SoftStuff AB** och **Stefan Lundgren** — Senior Java-arkitekt, systemutvecklare och grundare av **WashProof**.
+Modern, blixtsnabb och underhållsfri landningssida för **SoftStuff AB** och **Stefan Lundgren** — Senior Java-arkitekt, systemutvecklare och grundare av **Washproof**.
 
 ## Egenskaper
 - **100% Statisk & Blixtsnabb:** Ren semantisk HTML5 och modern CSS utan externa ramverk eller byggsteg. 100/100 i Google Lighthouse.
@@ -8,7 +8,7 @@ Modern, blixtsnabb och underhållsfri landningssida för **SoftStuff AB** och **
 - **Logotyp & Identitet:** Vald Fluent Ribbon-logotyp i sidhuvudet och som SVG-favicon.
 - **Fokusområden:**
   - Senior Java/fullstack-profil (20+ år, KTH & Chalmers).
-  - Spotlight-sektion för SaaS-produkten [WashProof](https://vsme.washproof.eu) (VSME/CSRD-hållbarhetsrapportering för småföretag och åkerier).
+  - Spotlight-sektion för SaaS-produkten [Washproof](https://vsme.washproof.eu) (VSME/CSRD-hållbarhetsrapportering för småföretag och åkerier).
   - Tidigare uppdragsgivare (Scania, Atlassian, Tele2, UC, HiQ, Arbetsförmedlingen, etc.).
 - **Automatisk CI/CD via GitHub Pages:** Inbyggt GitHub Actions workflow (`.github/workflows/deploy.yml`) som automatiskt publicerar sidan vid varje `git push`.
 
