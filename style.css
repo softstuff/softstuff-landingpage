@@ -474,6 +474,15 @@ img {
 }
 
 /* Spotlight: Washproof Section */
+.proof-gold {
+  color: #f59e0b;
+  font-weight: inherit;
+}
+
+.btn-washproof .proof-gold {
+  color: #fde68a;
+}
+
 .washproof-spotlight {
   background: linear-gradient(180deg, rgba(18, 24, 38, 0.7) 0%, rgba(11, 15, 23, 0.95) 100%);
   border-top: 1px solid var(--border-subtle);
