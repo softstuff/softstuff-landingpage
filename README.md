@@ -8,7 +8,7 @@ Modern, blixtsnabb och underhållsfri landningssida för **SoftStuff AB** och **
 - **Logotyp & Identitet:** Vald Fluent Ribbon-logotyp i sidhuvudet och som SVG-favicon.
 - **Fokusområden:**
   - Senior Java/fullstack-profil (20+ år, KTH & Chalmers).
-  - Spotlight-sektion för SaaS-produkten [Washproof](https://vsme.washproof.eu) (VSME/CSRD-hållbarhetsrapportering för småföretag och åkerier).
+  - Spotlight-sektion för SaaS-produkten [Washproof](https://washproof.eu/sv) (VS (tidigare VSME)/CSRD-hållbarhetsrapportering direkt från bokföringen).
   - Tidigare uppdragsgivare (Scania, Atlassian, Tele2, UC, HiQ, Arbetsförmedlingen, etc.).
 - **Automatisk CI/CD via GitHub Pages:** Inbyggt GitHub Actions workflow (`.github/workflows/deploy.yml`) som automatiskt publicerar sidan vid varje `git push`.
 

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SoftStuff AB — Senior Java-arkitekt & Mjukvaruingenjör</title>
   <meta name="description" content="SoftStuff AB — Stefan Lundgren. Senior Java-konsult, systemarkitekt och grundare med över 20 års erfarenhet av distribuerade system, backend och molnlösningar. Utvecklare av Washproof.">
-  <meta name="keywords" content="Java, Spring Boot, Kotlin, Systemarkitekt, Fullstack, Konsult, SoftStuff, Washproof, VSME, CSRD, Stockholm, Microservices">
   <meta name="author" content="Stefan Lundgren, SoftStuff AB">
+  <link rel="canonical" href="https://www.softstuff.se/">
   
   <!-- Open Graph / Social Media -->
   <meta property="og:type" content="website">
@@ -14,6 +14,59 @@
   <meta property="og:title" content="SoftStuff AB — Stefan Lundgren | Senior Java-arkitekt">
   <meta property="og:description" content="20+ års erfarenhet av verksamhetskritiska backend-system, molnarkitektur och grundare av hållbarhetsplattformen Washproof.">
   <meta property="og:image" content="https://www.softstuff.se/assets/logo.jpg">
+
+  <!-- Structured Data (Entity Graph: Stefan Lundgren ↔ SoftStuff AB ↔ Washproof) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://www.softstuff.se/#stefan",
+        "name": "Stefan Lundgren",
+        "jobTitle": "Senior Java-arkitekt & Grundare",
+        "url": "https://www.softstuff.se/",
+        "image": "https://www.softstuff.se/assets/stefan_profile.jpeg",
+        "worksFor": { "@id": "https://www.softstuff.se/#organization" },
+        "sameAs": [
+          "https://www.linkedin.com/in/softstuff/"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.softstuff.se/#organization",
+        "name": "SoftStuff AB",
+        "legalName": "SoftStuff AB",
+        "url": "https://www.softstuff.se/",
+        "logo": "https://www.softstuff.se/assets/logo.jpg",
+        "description": "SoftStuff AB — Senior Java-konsult, systemarkitekt och grundare av hållbarhetsplattformen Washproof.",
+        "founder": { "@id": "https://www.softstuff.se/#stefan" },
+        "brand": { "@id": "https://washproof.eu/#organization" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Stockholm",
+          "addressCountry": "SE"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/softstuff/"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://washproof.eu/#organization",
+        "name": "Washproof",
+        "legalName": "Softstuff AB",
+        "url": "https://washproof.eu/sv",
+        "description": "Hållbarhetsrapport enligt VS (tidigare VSME) direkt från bokföringen, spårbart från verifikat till rapport.",
+        "founder": { "@id": "https://www.softstuff.se/#stefan" },
+        "parentOrganization": { "@id": "https://www.softstuff.se/#organization" },
+        "sameAs": [
+          "https://www.linkedin.com/company/washproof-eu"
+        ]
+      }
+    ]
+  }
+  </script>
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -98,7 +151,7 @@
         <div class="hero-profile">
           <div class="profile-card">
             <div class="profile-img-wrap">
-              <img src="assets/stefan_profile.jpeg" alt="Stefan Lundgren — SoftStuff AB" class="profile-img">
+              <img src="assets/stefan_profile.jpeg" alt="Stefan Lundgren, grundare av SoftStuff AB och Washproof" class="profile-img" width="800" height="1000" fetchpriority="high">
             </div>
             <div class="profile-info">
               <h2 class="profile-name">Stefan Lundgren</h2>
@@ -133,63 +186,69 @@
               </span>
 
               <h2 class="washproof-title">
-                Wash<span class="proof-gold">proof</span> — <span class="brand-gradient">Revisionssäker klimatdata</span> för leverantörsledet
+                Wash<span class="proof-gold">proof</span> — <span class="brand-gradient">Spårbar klimatdata</span> för leverantörsledet
               </h2>
 
               <p class="washproof-desc">
-                EU:s CSRD-direktiv tvingar storföretag att granska sina underleverantörers utsläpp (Scope 3). För småföretag och åkerier innebär det ett hav av kalkylblad och risk för greenwashing-anklagelser. 
-                Jag har grundat och byggt <strong>Washproof</strong> som omvandlar faktiska bokföringstransaktioner (SIE-filer) och drivmedelsfakturor direkt till certifierade VSME-rapporter (EU 2025/1710).
+                EU:s CSRD-direktiv ställer allt högre krav på att storföretag samlar in klimatdata från sina underleverantörer (Scope 3). För små och medelstora företag innebär det ofta krångliga kalkylblad och otydliga underlag.
+                Jag har grundat och byggt <strong>Washproof</strong>, som omvandlar faktiska bokföringstransaktioner från Fortnox, Bokio, Bjorn Lunden, Spiris och SIE4 direkt till spårbara hållbarhetsrapporter enligt VS (EU 2026/1560 / C(2026) 5011, tidigare VSME).
               </p>
 
               <div class="washproof-features">
                 <div class="wp-feat">
-                  <span class="wp-feat-icon">✓</span>
+                  <span class="wp-feat-icon" aria-hidden="true">✓</span>
                   <div>
-                    <strong>Bokföringsnivå (SIE4)</strong>
-                    Spårbarhet ned till varje liter bränsle och verifikat.
+                    <strong>Spårbarhet från bokföringen</strong>
+                    Import från Fortnox, Bokio, Bjorn Lunden, Spiris och SIE4 — spårbart från verifikat till rapport.
                   </div>
                 </div>
                 <div class="wp-feat">
-                  <span class="wp-feat-icon">✓</span>
+                  <span class="wp-feat-icon" aria-hidden="true">✓</span>
                   <div>
-                    <strong>Officiell VSME-standard</strong>
-                    Fullt anpassat efter EU 2025/1710 och Energimyndigheten.
+                    <strong>EU:s VS-standard (tidigare VSME)</strong>
+                    Anpassat efter EU 2026/1560 (C(2026) 5011) och Energimyndigheten.
                   </div>
                 </div>
                 <div class="wp-feat">
-                  <span class="wp-feat-icon">✓</span>
+                  <span class="wp-feat-icon" aria-hidden="true">✓</span>
                   <div>
-                    <strong>Laura QA & Audit Token</strong>
-                    Automatisk kvalitetskontroll och manipuleringssäker token.
+                    <strong>Laura QA & spårbarhetsstöd</strong>
+                    Automatisk kvalitetskontroll och tydlig koppling mellan rapport och bokföringsunderlag.
                   </div>
                 </div>
                 <div class="wp-feat">
-                  <span class="wp-feat-icon">✓</span>
+                  <span class="wp-feat-icon" aria-hidden="true">✓</span>
                   <div>
                     <strong>Modern SaaS-arkitektur</strong>
-                    Byggt i Nuxt 3, TypeScript, Tailwind och Firebase.
+                    Byggt i Nuxt 4, TypeScript, Tailwind och Firebase.
                   </div>
                 </div>
               </div>
 
               <div class="washproof-actions">
-                <a href="https://vsme.washproof.eu" target="_blank" rel="noopener noreferrer" class="btn-washproof">
+                <a href="https://washproof.eu/sv" target="_blank" rel="noopener noreferrer" class="btn-washproof">
                   Utforska Washproof
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
                 </a>
-                <span style="font-size: 0.88rem; color: var(--text-dim);">
-                  Live i produktion: <a href="https://vsme.washproof.eu" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">vsme.washproof.eu</a>
-                </span>
+                <a href="https://washproof.eu/sv" target="_blank" rel="noopener noreferrer" class="washproof-text-link">
+                  Washproof – hållbarhetsrapport enligt VS direkt från bokföringen
+                </a>
               </div>
+              <p class="washproof-sublinks">
+                Läs mer:
+                <a href="https://washproof.eu/sv/guider/vs-2026-vs-vsme" target="_blank" rel="noopener noreferrer">Guide: VS 2026 vs VSME</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://washproof.eu/sv/partners" target="_blank" rel="noopener noreferrer">Partners (redovisningsbyråer)</a>
+              </p>
             </div>
 
             <!-- Washproof Visual Preview -->
             <div class="washproof-visual">
               <div class="wp-banner-card">
-                <img src="assets/washproof_vsme_banner.png" alt="Washproof VSME Banner" class="wp-banner-img">
-                <img src="assets/washproof_laura_inspector.png" alt="Laura — Washproof Quality Inspector" class="wp-mascot-img">
+                <img src="assets/washproof_vsme_banner.png" alt="Washproof – hållbarhetsrapport enligt VS" class="wp-banner-img" width="1000" height="260" loading="lazy">
+                <img src="assets/washproof_laura_inspector.png" alt="Laura — Washproofs kvalitetsgranskare" class="wp-mascot-img" width="1024" height="1024" loading="lazy">
                 <div class="wp-token-badge">
-                  Token: wp-vsme-2025-b1-verified
+                  VS · EU 2026/1560 · C(2026) 5011
                 </div>
               </div>
             </div>
@@ -443,7 +502,7 @@
       </div>
 
       <ul class="footer-links">
-        <li><a href="https://vsme.washproof.eu" target="_blank" rel="noopener noreferrer">Washproof (SaaS)</a></li>
+        <li><a href="https://washproof.eu/sv" target="_blank" rel="noopener noreferrer">Washproof – VS-rapportering</a></li>
         <li><a href="https://www.linkedin.com/in/softstuff/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         <li><a href="#kontakt" id="footerContactLink">Kontakt</a></li>
       </ul>

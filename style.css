@@ -613,6 +613,37 @@ img {
   box-shadow: 0 6px 24px rgba(6, 182, 212, 0.55);
 }
 
+.washproof-text-link {
+  font-size: 0.9rem;
+  color: var(--accent-cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.washproof-text-link:hover {
+  color: var(--text-main);
+}
+
+.washproof-sublinks {
+  margin-top: 14px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.washproof-sublinks a {
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.washproof-sublinks a:hover {
+  color: var(--accent-cyan);
+}
+
 .washproof-visual {
   display: flex;
   flex-direction: column;
